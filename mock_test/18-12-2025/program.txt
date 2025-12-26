@@ -1,0 +1,2 @@
+1. WAp to find gratest number in three un equla number
+2.WAP to make a simple calculator using switch

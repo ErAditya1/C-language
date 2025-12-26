@@ -1,0 +1,24 @@
+// WAP to find substraction of two numbers using user defined function
+
+
+#include<stdio.h>
+
+void main(){
+	// function declaration
+	int sub(int, int);
+	
+	int n1,n2;
+	printf("Enter first number: ");
+	scanf("%d",&n1);
+	printf("Enter second number: ");
+	scanf("%d",&n2);
+	
+	printf("Substraction is: %d", sub(n1,n2));
+	
+}
+
+// function definition
+
+int sub(int a, int b){
+	return a-b;
+}

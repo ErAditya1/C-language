@@ -1,0 +1,14 @@
+Switch: Switch is a keyword which works as case control. It is used to create a menue based program.
+Syntax:> 
+switch(expression){
+
+	case 1:
+		//code 
+		break;
+	case 2:
+		//code
+		break;
+	default:
+		//code
+
+}
